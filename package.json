@@ -1,0 +1,26 @@
+{
+  "name": "orange-demo-launcher",
+  "version": "1.0.0",
+  "description": "Orange Telecom - Demo Platform Launcher",
+  "private": true,
+  "scripts": {
+    "demo": "concurrently --kill-others --names \"HOME,VRFO,VRBO,VLFO,VLBO\" -c \"cyan,yellow,yellow,yellow,yellow\" \"cd home && npm run dev\" \"cd VRFO && npm run dev\" \"cd VRBO && npm run dev\" \"cd VLFO && npm run dev\" \"cd VLBO && npm run dev\"",
+    "install-all": "npm run install-home && npm run install-vrfo && npm run install-vrbo && npm run install-vlfo && npm run install-vlbo",
+    "install-home": "cd home && npm install",
+    "install-vrfo": "cd VRFO && npm install",
+    "install-vrbo": "cd VRBO && npm install",
+    "install-vlfo": "cd VLFO && npm install",
+    "install-vlbo": "cd VLBO && npm install"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "keywords": [
+    "orange",
+    "telecom",
+    "demo",
+    "launcher"
+  ],
+  "author": "Orange Telecom",
+  "license": "UNLICENSED"
+}
